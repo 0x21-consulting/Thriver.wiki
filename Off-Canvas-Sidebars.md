@@ -44,11 +44,11 @@ Lastly, we can create an element which toggles the display of said sidebar.
 
 Any element can be treated as a sidebar toggle switch. The only requirement is that the element has the attribute `data-sidebar` and that it's value is that of which resembles the given sidebar's `id` property.
 
-`<button data-sidebar="foo" data-width="356" data-position="left">Donate</button>`
+`<button data-sidebar="foo">Foo</button>`
 
 **And that's it. Happy clicking!**
 
 ***
 
 
-_This page is subject to change as the Thriver file tree evolves._
+_This page is subject and likely to change._
