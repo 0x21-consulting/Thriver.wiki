@@ -20,7 +20,7 @@ All properties are required for the sidebar to function.
             id: 'foo', //Sets the ID of the sidebar which will be targeted by 'data-sidebar' elements
             width: 656, //Any width accepted
             position:'left', //Accepts 'left'/'right'
-            content: 'template' //Template containing said sidebar's content
+            content: 'template' //Template name containing given sidebar's content
         },
     }];
 
