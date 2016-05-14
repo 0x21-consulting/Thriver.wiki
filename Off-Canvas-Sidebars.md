@@ -24,7 +24,8 @@ All properties are required for the sidebar to function.
         },
     }];
 
-###
+
+***
 
 
 ##2. Update the sidebar widths via LESS (Ideally will do automatically)
