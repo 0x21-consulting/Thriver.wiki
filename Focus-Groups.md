@@ -9,8 +9,8 @@ Options include:
 * `global` Makes the group always accessible regardless of UI states.
 * `group` This should be applied to any pieces of context only visible during a specific UI state.
 
-Then we need to toggle focusability on said element. We do this by modifying the attribute, `data-focus-state`.
-All elements containing the attribute, `data-focus-group` remain accessible by default. Setting `data-focus-state` equal to `inactive` will render the group temporarily unavailable until the data-focus-state is reverted back to `active` or removed.
+Then we need to toggle focusability of elements within said `data-focus-group`. We do this by modifying the attribute, `data-focus-state`.
+All elements remain accessible by default. Setting `data-focus-state` equal to `inactive` will render the group temporarily unavailable until the data-focus-state is reverted back to `active` or removed programmatically.
 
 ***
 
