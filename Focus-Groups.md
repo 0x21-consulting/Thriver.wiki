@@ -10,11 +10,11 @@ Options include:
 * `group` This should be applied to any pieces of context only visible during a specific UI state.
 
 Then we need to toggle focusability of elements within said `data-focus-group`. We do this by modifying the attribute, `data-focus-state`.
-All elements remain accessible by default. Setting `data-focus-state` equal to `inactive` will render the group temporarily unavailable until the data-focus-state is reverted back to `active` or removed programmatically.
+All elements remain accessible by default. Setting `data-active` equal to `false` will render the group temporarily unavailable until the data-focus-state is reverted back to `active` or removed programmatically.
 
 ***
 
 
 Example
 
-`<section data-focus-group="group" data-focus-state="active">...</section>`
+`<section data-focus-group="group" data-active="true">...</section>`
