@@ -7,4 +7,4 @@ Thriver keeps the user in mind. All packages are ARIA compliant and have been te
 * Application Configuration
 * [Iconography](https://github.com/enove/Thriver/wiki/Iconography)
 * [Off Canvas Sidebars] (https://github.com/enove/Thriver/wiki/Off-Canvas-Sidebars)
-* [Focus Groups] (https://github.com/enove/Thriver/wiki/Focus-Triggers)
+* [Focus Groups] (https://github.com/enove/Thriver/wiki/Focus-Groups)
