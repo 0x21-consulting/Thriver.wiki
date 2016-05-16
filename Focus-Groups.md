@@ -4,6 +4,10 @@ For instance, we may want to prevent a section from being accessed via the tab k
 Focus Groups are here to take care of these needs.
 We can control the focusability of a given area by adding a unique dataset, `data-focus` to a said focusable elements container. This works in conjunction with the `aria-hidden` function. (See `aria-hidden`)
 
+
+***
+
+
 First we add a `data-focus` attribute.
 Options include:
 * `global` Makes the group always accessible regardless of UI states.
