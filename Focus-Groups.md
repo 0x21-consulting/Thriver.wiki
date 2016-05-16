@@ -11,7 +11,7 @@ Options include:
 
 By adding the `data-focus` attribute to the container, we will first see no results. That is because `data-focus` works in conjunction with `data-visible`.
 
-All elements remain accessible by default. Setting `data-visible` equal to `false` will render the group temporarily unavailable until the `data-visible` attribute is reverted back to `active` or removed programmatically.
+All elements remain accessible by default. Setting `data-visible` equal to `hidden` will render the group temporarily unavailable until the `data-visible` attribute is reverted back to `visible` or removed programmatically.
 
 **Note that it is important to give any element working as a `data-focus` a unique id attribute.**
 
