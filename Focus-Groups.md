@@ -12,6 +12,8 @@ Options include:
 Then we need to toggle focusability of elements within said `data-focus-group`. We do this by modifying the attribute, `data-active`.
 All elements remain accessible by default. Setting `data-active` equal to `false` will render the group temporarily unavailable until the data-focus-state is reverted back to `active` or removed programmatically.
 
+Note that it is important to give any element working as a `data-focus` a unique id attribute.
+
 ***
 
 
