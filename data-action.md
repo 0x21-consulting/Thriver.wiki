@@ -7,5 +7,5 @@ Current `data-action` values include:
 
 ### Generic Actions
 * more
-* unregister
+* eventUnregister
 * details
